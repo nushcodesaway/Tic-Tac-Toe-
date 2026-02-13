@@ -1,4 +1,4 @@
-# 🌸 Cute Tic Tac Toe
+# 🌸Tic Tac Toe
 
 A cute pastel-themed Tic Tac Toe game built with HTML, CSS, and JavaScript.
 
